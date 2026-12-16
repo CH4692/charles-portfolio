@@ -1,9 +1,9 @@
+import { ArrowDown, ArrowUpRight } from 'lucide-react';
 import Image from 'next/image';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 
 import CtaButton from '@/components/CtaButton';
 import Icons from '@/components/Icons';
-import { getAvailability } from '@/data/experience';
 import { localizedPath } from '@/i18n/paths';
 import type { Locale } from '@/i18n/routing';
 
@@ -14,66 +14,57 @@ export default async function Home({ params }: Props) {
   setRequestLocale(loc);
   const locale = loc as Locale;
   const t = await getTranslations('Home');
-  const availability = getAvailability(locale);
 
   return (
     <section
       id="home"
-      className="hero-enter flex min-h-[calc(100dvh-var(--header-h))] scroll-mt-[var(--header-h)] flex-col justify-center gap-10 py-12 lg:flex-row lg:items-center lg:justify-between lg:gap-12"
+      className="hero-enter mx-auto grid max-w-6xl scroll-mt-[var(--header-h)] items-center gap-8 px-4 py-12 md:grid-cols-[1.4fr_1fr] md:py-20 lg:py-24"
     >
-      <div className="mt-8 w-full max-w-xl min-w-0 text-left sm:mt-12">
-        <p className="text-cool-grey mb-3 font-sans text-sm tracking-[0.22em] uppercase">
+      <div>
+        <p className="text-primary flex items-center gap-3 text-xs font-bold tracking-[0.17em] uppercase before:h-px before:w-8 before:bg-current">
           {t('eyebrow')}
         </p>
-
-        <h1 className="font-display from-cta-grad-start to-cta-grad-end bg-gradient-to-r bg-clip-text text-4xl break-words text-transparent sm:text-5xl lg:text-6xl">
+        <h1 className="mt-5 text-[clamp(2.6rem,11vw,5.6rem)] leading-[1.08] font-extrabold tracking-[-0.065em] md:text-[clamp(3rem,6.6vw,5.6rem)]">
           Charles Heller
+          <span aria-hidden className="text-primary after:content-['.']" />
         </h1>
-
-        <h2 className="font-display mt-4 text-2xl leading-snug sm:text-3xl lg:text-[2.15rem]">
-          {t('headline')}
-        </h2>
-
-        <p className="text-cool-grey mt-5 mb-4 max-w-xl leading-7">{t('body')}</p>
-
-        <p className="text-primary/90 mb-6 text-sm font-medium tracking-wide">{availability}</p>
-
-        <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
+        <h2 className="mt-4 text-xl font-semibold tracking-tight lg:text-2xl">{t('headline')}</h2>
+        <p className="text-cool-grey mt-5 max-w-[33rem] leading-7 lg:text-lg lg:leading-8">
+          {t('body')}
+        </p>
+        <div className="mt-8 flex flex-wrap gap-3 text-sm sm:text-base">
           <CtaButton
-            addClass="w-full sm:w-auto"
             name={t('viewWork')}
             targetId="work"
-            variant="primary"
+            icon={<ArrowDown size={17} />}
+            addClass="inline-flex items-center gap-2"
           />
-          {/* Hard nav: soft transitions out of the parallel-route portfolio layout can leave the URL on /{locale}. */}
           <a
             href={localizedPath(locale, '/cv')}
-            className="border-primary/60 hover:border-primary focus-ring inline-flex w-full items-center justify-center rounded-lg border px-5 py-2.5 font-medium text-white transition duration-300 hover:scale-[1.03] hover:bg-white/5 sm:w-auto"
+            className="focus-ring hover:border-primary inline-flex items-center gap-2 rounded-lg border border-white/25 px-4 py-3 font-semibold transition-colors"
           >
             {t('viewCv')}
+            <ArrowUpRight size={17} />
           </a>
         </div>
-
-        <p className="text-cool-grey mt-7 text-sm tracking-wide">{t('trustLine')}</p>
-
         <Icons />
       </div>
-
-      <div className="hero-portrait w-full max-w-md shrink-0 lg:max-w-lg">
-        <div className="relative aspect-[4/5] overflow-hidden rounded-2xl border border-white/10 bg-white/[0.02] shadow-[0_28px_64px_-20px_rgba(0,0,0,0.55)]">
-          <Image
-            src="/me.png"
-            alt={t('portraitAlt')}
-            fill
-            priority
-            sizes="(max-width: 1024px) 100vw, 512px"
-            className="object-cover object-top"
-          />
-          <div
-            aria-hidden
-            className="from-background/50 pointer-events-none absolute inset-0 bg-linear-to-t via-transparent to-transparent"
-          />
+      <div className="hero-portrait mx-auto w-full max-w-[25rem]">
+        <div className="border-primary/25 relative mx-auto aspect-square w-11/12 rounded-full border p-3">
+          <div className="bg-primary/10 relative h-full overflow-hidden rounded-full">
+            <Image
+              src="/me.png"
+              alt={t('portraitAlt')}
+              fill
+              priority
+              sizes="(max-width: 430px) 85vw, 370px"
+              className="object-cover object-top"
+            />
+          </div>
         </div>
+        <p className="text-cool-grey before:bg-primary mt-6 text-center text-xs leading-5 text-balance before:mr-2 before:inline-block before:size-2 before:rounded-full">
+          {t('availability')}
+        </p>
       </div>
     </section>
   );

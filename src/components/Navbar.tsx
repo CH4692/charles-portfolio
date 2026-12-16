@@ -34,10 +34,10 @@ export default function Navbar() {
   }
 
   return (
-    <header className="border-border bg-background fixed inset-x-0 top-0 z-50 h-[var(--header-h)] min-h-[var(--header-h)] border-b-1 opacity-95 shadow-2xl">
+    <header className="border-border bg-background bg-background/95 fixed inset-x-0 top-0 z-50 h-[var(--header-h)] min-h-[var(--header-h)] border-b backdrop-blur-md">
       <nav
         aria-label={t('ariaLabel')}
-        className="flex h-full items-center justify-between px-5 sm:p-9"
+        className="mx-auto flex h-full max-w-[74.5rem] items-center justify-between px-5 sm:px-9"
       >
         <Logo width={39} height={39} />
         <div className="flex items-center gap-3 md:hidden">

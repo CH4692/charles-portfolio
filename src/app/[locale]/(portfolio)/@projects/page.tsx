@@ -20,7 +20,7 @@ export default async function Projects({ params }: Props) {
   return (
     <section
       id="work"
-      className="from-sec-gra-start to-background flex w-full scroll-mt-[var(--header-h)] items-center bg-linear-to-br py-20"
+      className="flex w-full scroll-mt-[var(--header-h)] items-center border-t border-white/10 py-16 lg:py-24"
     >
       <div className="mx-auto w-full max-w-6xl px-4">
         <Title>{tSection('eyebrow')}</Title>
@@ -31,7 +31,6 @@ export default async function Projects({ params }: Props) {
         <div className="mt-12 flex flex-col gap-16">
           {featured.map((project, index) => {
             const bullets = [
-              { label: t('result'), text: project.result },
               { label: t('problem'), text: project.problem },
               { label: t('approach'), text: project.approach },
               { label: t('testing'), text: project.testing },
@@ -54,7 +53,7 @@ export default async function Projects({ params }: Props) {
                     priority={index === 0}
                     fillHeight
                     sizes="(max-width: 1024px) 100vw, 50vw"
-                    className="min-h-[300px] lg:min-h-[420px]"
+                    className="min-h-[210px] sm:min-h-[300px] lg:min-h-[420px]"
                   />
 
                   <div className="flex flex-col justify-center p-6 md:p-8 lg:p-10">
@@ -62,17 +61,8 @@ export default async function Projects({ params }: Props) {
                       {project.title}
                     </h3>
                     <p className="text-cool-grey mt-3 text-sm leading-7 md:text-base">
-                      {project.outcome}
+                      {project.result}
                     </p>
-
-                    <ul className="mt-5 space-y-3">
-                      {bullets.map((bullet) => (
-                        <li key={bullet.label} className="text-sm leading-6">
-                          <span className="text-primary font-medium">{bullet.label}</span>
-                          <span className="text-cool-grey"> — {bullet.text}</span>
-                        </li>
-                      ))}
-                    </ul>
 
                     {project.metrics?.length > 0 && (
                       <div className="mt-5 flex flex-wrap gap-2">
@@ -87,17 +77,30 @@ export default async function Projects({ params }: Props) {
                       </div>
                     )}
 
-                    <div className="mt-5 flex flex-wrap gap-2">
-                      {project.tech.map((tech) => (
-                        <span
-                          key={tech}
-                          className="rounded-full border border-white/15 px-3 py-1 text-xs text-gray-200"
-                        >
-                          {tech}
-                        </span>
-                      ))}
-                    </div>
+                    <details className="mt-5 border-y border-white/10 text-sm open:pb-5">
+                      <summary className="hover:text-primary cursor-pointer py-4 font-semibold">
+                        {t('details')}
+                      </summary>
+                      <ul className="space-y-3">
+                        {bullets.map((bullet) => (
+                          <li key={bullet.label} className="text-sm leading-6">
+                            <span className="text-primary font-medium">{bullet.label}</span>
+                            <span className="text-cool-grey"> — {bullet.text}</span>
+                          </li>
+                        ))}
+                      </ul>
 
+                      <div className="mt-5 flex flex-wrap gap-2">
+                        {project.tech.map((tech) => (
+                          <span
+                            key={tech}
+                            className="rounded-full border border-white/15 px-3 py-1 text-xs text-gray-200"
+                          >
+                            {tech}
+                          </span>
+                        ))}
+                      </div>
+                    </details>
                     <div className="mt-6 flex flex-wrap items-center gap-4">
                       {(project.caseStudy || project.slug === 'navissedes') && (
                         <Link

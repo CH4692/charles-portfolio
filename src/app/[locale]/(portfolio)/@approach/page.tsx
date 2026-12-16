@@ -16,7 +16,7 @@ export default async function Approach({ params }: Props) {
   return (
     <section
       id="approach"
-      className="from-sec-gra-start to-background flex min-h-[calc(100dvh-var(--header-h))] w-full scroll-mt-[var(--header-h)] items-center bg-linear-to-br py-20"
+      className="flex w-full scroll-mt-[var(--header-h)] items-center border-t border-white/10 py-16 lg:py-24"
     >
       <div className="mx-auto w-full max-w-6xl px-4">
         <Title>{t('eyebrow')}</Title>
