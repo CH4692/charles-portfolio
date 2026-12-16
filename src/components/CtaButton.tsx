@@ -24,7 +24,7 @@ export default function CtaButton({
     'focus-ring cursor-pointer rounded-lg px-5 py-2.5 font-semibold transition duration-300 ease-in-out hover:scale-[1.03]';
   const styles =
     variant === 'primary'
-      ? 'text-background from-cta-grad-start to-cta-grad-end bg-gradient-to-br shadow-lg shadow-primary/20 hover:shadow-primary/40'
+      ? 'text-background bg-primary hover:bg-white'
       : 'border-primary/70 text-white border bg-transparent hover:border-primary hover:bg-white/5';
 
   return (

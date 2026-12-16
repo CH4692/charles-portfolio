@@ -8,7 +8,7 @@
   },
   "Nav": {
     "ariaLabel": "Hauptnavigation",
-    "work": "Work",
+    "work": "Projekte",
     "approach": "Ansatz",
     "experience": "Erfahrung",
     "stack": "Stack",
@@ -34,19 +34,20 @@
     "german": "Deutsch"
   },
   "Home": {
-    "eyebrow": "Quality-Driven Software Engineer",
-    "headline": "Ich baue zuverlässige Web-Apps — mit Testing, Architektur und Automation von Tag eins.",
-    "body": "Enterprise-QA und Testmanagement treffen moderne Fullstack-Delivery — QA Automation, Playwright, Next.js und AWS. Standort Deutschland · offen für Remote und Hybrid.",
-    "viewWork": "Selected Work ansehen",
-    "viewCv": "CV ansehen",
-    "trustLine": "Charles Heller · Swiss Life · Playwright / TypeScript · Next.js",
-    "portraitAlt": "Charles Heller"
+    "eyebrow": "Software Engineer",
+    "headline": "Fullstack-Entwicklung & QA Automation",
+    "body": "Ich entwickle Webanwendungen mit Next.js und TypeScript. Mit Playwright teste ich, ob zentrale Abläufe wie Buchung und Zahlung auch nach jedem Update funktionieren.",
+    "viewWork": "Projekte",
+    "viewCv": "Lebenslauf",
+    "portraitAlt": "Charles Heller",
+    "availability": "Offen für Projekte und Festanstellung · Deutschland & remote"
   },
   "Credibility": {
     "ariaLabel": "Gebaut mit und für",
-    "prefix": "Gebaut mit / für"
+    "prefix": "Stationen & Projekte"
   },
   "Work": {
+    "details": "Technische Details",
     "eyebrow": "Selected Work",
     "headline": "End-to-end gelieferte Produkte — mit eingebauter Qualität.",
     "intro": "Von Sitzplänen und Payments bis Booking-Flows und Automation Suites: Architektur, Delivery und Testbarkeit als ein System.",
@@ -60,8 +61,8 @@
   },
   "Approach": {
     "eyebrow": "Wie ich arbeite",
-    "headline": "Qualität gehört dazu, wie das Produkt gebaut wird — keine Phase am Ende.",
-    "body": "Das ist mein Vorteil gegenüber reinen Frontend-Profilen und reiner manueller QA: Ich shippe Features und designe die Systeme, die sie zuverlässig halten."
+    "headline": "Tests gehören für mich zur Entwicklung.",
+    "body": "Ich kläre zuerst, welche Abläufe für Nutzer entscheidend sind. Daraus entstehen konkrete Testfälle, die ich zusammen mit der Funktion entwickle."
   },
   "Experience": {
     "eyebrow": "Erfahrung",
@@ -79,8 +80,8 @@
     "pdf": "CV-PDF herunterladen"
   },
   "WorkSection": {
-    "eyebrow": "Selected Work",
-    "intro": "Case Studies, die zeigen, wie ich Software shippe — und welche Qualitäts-Systeme mitkommen."
+    "eyebrow": "Ausgewählte Projekte",
+    "intro": "Wie ich Buchungen, Sitzplatzwahl und Zahlungen umgesetzt und getestet habe."
   },
   "ContactForm": {
     "name": "Name",

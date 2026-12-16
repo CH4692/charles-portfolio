@@ -34,19 +34,20 @@
     "german": "Deutsch"
   },
   "Home": {
-    "eyebrow": "Quality-Driven Software Engineer",
-    "headline": "I build reliable web apps — with testing, architecture, and automation from day one.",
-    "body": "Enterprise QA and test management experience meets modern fullstack delivery — QA Automation, Playwright, Next.js, and AWS. Based in Germany · open to remote and hybrid roles.",
+    "eyebrow": "Software Engineer",
+    "headline": "Full-stack development & QA automation",
+    "body": "I build web applications with Next.js and TypeScript. I use Playwright to check that critical flows like booking and payment keep working after each release.",
     "viewWork": "View selected work",
     "viewCv": "View CV",
-    "trustLine": "Charles Heller · Swiss Life · Playwright / TypeScript · Next.js",
-    "portraitAlt": "Charles Heller"
+    "portraitAlt": "Charles Heller",
+    "availability": "Open to projects and full-time roles · Germany & remote"
   },
   "Credibility": {
     "ariaLabel": "Trusted by and built for",
-    "prefix": "Built with / for"
+    "prefix": "Experience & projects"
   },
   "Work": {
+    "details": "Technical details",
     "eyebrow": "Selected Work",
     "headline": "Products shipped end-to-end — with quality engineered in.",
     "intro": "From seating and payments to booking flows and automation suites: architecture, delivery, and testability as one system.",
@@ -60,8 +61,8 @@
   },
   "Approach": {
     "eyebrow": "How I Work",
-    "headline": "Quality is part of how the product gets built — not a phase at the end.",
-    "body": "This is the wedge I bring versus pure frontend profiles and pure manual QA: I ship features and design the systems that keep them reliable."
+    "headline": "Testing starts with the first feature.",
+    "body": "I identify the flows people rely on most and turn them into test cases as I build each feature."
   },
   "Experience": {
     "eyebrow": "Experience",
@@ -79,8 +80,8 @@
     "pdf": "Download CV PDF"
   },
   "WorkSection": {
-    "eyebrow": "Selected Work",
-    "intro": "Case studies that show how I ship software — and the quality systems that travel with it."
+    "eyebrow": "Selected work",
+    "intro": "How I built and tested booking, seat selection and payment flows."
   },
   "ContactForm": {
     "name": "Name",

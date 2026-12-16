@@ -36,9 +36,9 @@ export default async function PortfolioLayout({
       </a>
       <Navbar />
       <main id="main" className="pt-[var(--header-h)]">
-        <div className="px-5 sm:px-9">{home}</div>
+        <div className="px-1 sm:px-5">{home}</div>
         <CredibilityStrip />
-        <div className="px-5 sm:px-9">
+        <div className="px-1 sm:px-5">
           {projects}
           {approach}
           {about}
